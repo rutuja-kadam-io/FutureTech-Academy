@@ -1,0 +1,27 @@
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows system files
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+
+# Linux temporary/backup files
+*~
+.Trash-*
+
+# Editor and IDE directories
+.vscode/
+.idea/
+*.swp
+*.swo
+*.bak
+
+# Logs and temporary artifacts
+*.log
+*.tmp
+*.zip
